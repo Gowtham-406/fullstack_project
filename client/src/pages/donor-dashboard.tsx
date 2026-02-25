@@ -1,6 +1,6 @@
 import Navbar from "@/components/layout/Navbar";
 import StatsCard from "@/components/dashboard/StatsCard";
-import DonationCard, { DonationItem } from "@/components/donations/DonationCard";
+import DonationCard, { DonationItem } from "@/components/donations/Donationcard";
 import { Plus, Package, Calendar, Activity } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";

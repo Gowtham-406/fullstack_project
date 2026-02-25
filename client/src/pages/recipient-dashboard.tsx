@@ -1,5 +1,5 @@
 import Navbar from "@/components/layout/Navbar";
-import DonationCard, { DonationItem } from "@/components/donations/DonationCard";
+import DonationCard, { DonationItem } from "@/components/donations/Donationcard";
 import { Search, MapPin, Filter } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
